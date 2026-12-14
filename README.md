@@ -96,3 +96,7 @@ This repo started in 2020 as a Fastify + Sequelize CRUD boilerplate. In 2026 it 
 ## License
 
 [MIT](./LICENSE), Vishal Kumar.
+
+## About
+
+Created and maintained by [Vishal Kumar](https://thevishalkumar.com). I write about engineering at [funGyaan](https://fungyaan.com).
